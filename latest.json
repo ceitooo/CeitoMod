@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "CeitoMod v0.2.8: Eliminación definitiva del popup de Ambiguous package name en Rocket League (sin mods/ folder ni caves recursivas). Nueva función Spawn de Ítems / Drop Animation estilo Horizon RL con sonido sintetizado Web Audio, pantalla completa auténtica, búsqueda de crossovers y botón EQUIP NOW integrado.",
-  "pub_date": "2026-11-29T03:24:18.562Z",
+  "version": "0.2.9",
+  "notes": "CeitoMod v0.2.9: Horizon RL completo con pestañas TITLES y MISC funcionales, Spawn Drop como animación pura de recompensa (sin alterar ni reemplazar archivos de autos en disco), botón en juego [ 🎁 HORIZON RL ] en el overlay de Rocket League, y corrección del Equipamiento aleatorio (Randomizer) para conservar tu auto por defecto y no pedir autos DLC que no posees.",
+  "pub_date": "2026-11-29T05:52:05.117Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUT0Z3QUFBQUFBQVd2R3RkckFJM3hNYzBXTHB4SzFEb3hESWFIelJFaGRRUE9jWUhPemEwRW12NUpzOVhFMnlFdnVSZWxVWWFOVDZmekV2QXU2ejcrY2FnRXVQWEIvVkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyNjU4CWZpbGU6Q2VpdG9Nb2QtVXBkYXRlci5leGUJdmVyc2lvbjowLjIuOAphZ2l4N3ppWnVIV1FXWnZmd2dJdGxUN0t0bWxCakNIWW4zZUhQcEVzRlB4cTMrZUlZekhiY2hZbExoRkhvT1E5WjBWdlBBa3BNMlBOcjhoRWR2M3ZBdz09Cg==",
-      "url": "https://github.com/ceitooo/CeitoMod/releases/download/v0.2.8/CeitoMod-Updater.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUT0Z3QUFBQUFBQWFwdEt2NWJrRkdtbWFtNzRSM002T1pnYkJ5S043cHRJWEhTS3VvZEpYQ0gyeFRQSXA1RnhabDE4WEF5ZXlDWkRaSmtLREg0YXZZcjM4aG1tYkhZZmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMxNTI1CWZpbGU6Q2VpdG9Nb2QtVXBkYXRlci5leGUJdmVyc2lvbjowLjIuOQp6MklJY0RUNnZNZlNkaytVMUt5OEYrU21GZ0FmRkdhdmdUOGpvUUZZa0cwaDhkVEc0K0lSRi9UaWlXTElPdGJJT0NBaGVHMGF3NDJCN2FtazJnd0xBdz09Cg==",
+      "url": "https://github.com/ceitooo/CeitoMod/releases/download/v0.2.9/CeitoMod-Updater.exe"
     }
   }
 }
