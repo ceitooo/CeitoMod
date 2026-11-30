@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "notes": "CeitoMod v0.2.9: Horizon RL completo con pestañas TITLES y MISC funcionales, Spawn Drop como animación pura de recompensa (sin alterar ni reemplazar archivos de autos en disco), botón en juego [ 🎁 HORIZON RL ] en el overlay de Rocket League, y corrección del Equipamiento aleatorio (Randomizer) para conservar tu auto por defecto y no pedir autos DLC que no posees.",
-  "pub_date": "2026-11-29T05:52:05.117Z",
+  "version": "0.3.0",
+  "notes": "CeitoMod v0.3.0: Renombrado completo a CeitoDrop (sin Horizon ni Discord), rutas globales funcionales desde barra lateral (/ceitodrop), Plugins Hub, Overlay HUD [🎁 CEITODROP] y tecla F9; miniaturas reales en el Drop, títulos personalizados, créditos personalizados, selector de carrocería en Equipamiento aleatorio, y avisos de compatibilidad para explosiones de gol como Death Star (Estrella de la muerte).",
+  "pub_date": "2026-11-30T04:14:16.858Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUT0Z3QUFBQUFBQWFwdEt2NWJrRkdtbWFtNzRSM002T1pnYkJ5S043cHRJWEhTS3VvZEpYQ0gyeFRQSXA1RnhabDE4WEF5ZXlDWkRaSmtLREg0YXZZcjM4aG1tYkhZZmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMxNTI1CWZpbGU6Q2VpdG9Nb2QtVXBkYXRlci5leGUJdmVyc2lvbjowLjIuOQp6MklJY0RUNnZNZlNkaytVMUt5OEYrU21GZ0FmRkdhdmdUOGpvUUZZa0cwaDhkVEc0K0lSRi9UaWlXTElPdGJJT0NBaGVHMGF3NDJCN2FtazJnd0xBdz09Cg==",
-      "url": "https://github.com/ceitooo/CeitoMod/releases/download/v0.2.9/CeitoMod-Updater.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUT0Z3QUFBQUFBQWNkL1UwcU9nUWFxRmZhdGVzaXMwQWI0bTVJRGxwVlRKTWxSWFhLdlV5OEE0RHVNR0NSajlENk12cUtVYm9IRVdsM2FqeTQ0Y2FLYXJQR3NXVGhqU2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEyMDU2CWZpbGU6Q2VpdG9Nb2QtVXBkYXRlci5leGUJdmVyc2lvbjowLjMuMApFK1c3UDVGTndNVkVEVGlQdkdXRVkrYmt0SGVORkxadnZVYnhVa1BNV0lJQXNJNmR5OFNaMzZSQVE4WlNUS2dteFZhUUJoZ3M0ZUhKZUtsdW9reDFEUT09Cg==",
+      "url": "https://github.com/ceitooo/CeitoMod/releases/download/v0.3.0/CeitoMod-Updater.exe"
     }
   }
 }
