@@ -2,6 +2,10 @@
 
 Suite de gestión de mapas personalizados, complementos visuales y herramientas de cliente.
 
+[![Video de presentación de CeitoMod](docs/video.webp)](https://github.com/ceitooo/CeitoMod/releases/download/v0.3.5/CeitoMod_Presentacion.mp4)
+
+[Bajar el video completo](https://github.com/ceitooo/CeitoMod/releases/download/v0.3.5/CeitoMod_Presentacion.mp4) (2:12, con sonido).
+
 ## Características
 
 - **Gestor de Mapas:** Descarga, instalación y organización de mapas de práctica y arenas personalizadas.
